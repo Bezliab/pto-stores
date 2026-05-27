@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@import 'variables.css';
+@import 'reset.css';
+@import 'typography.css';
+@import 'layout.css';
+@import 'navbar.css';
+@import 'footer.css';
+@import 'product.css';
+@import 'cart.css';
+@import 'checkout.css';
+@import 'dashboard.css';
+@import 'responsive.css';
+
+/* Auth pages */
+.auth-body      { background: var(--color-bg-page); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: var(--sp-8) var(--sp-4); }
+.auth-logo      { font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--color-navy); margin-bottom: var(--sp-8); letter-spacing: -0.02em; }
+.auth-logo span { color: var(--color-accent); }
+.auth-card      { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: var(--sp-8); width: 100%; max-width: 420px; box-shadow: var(--shadow-lg); }
+.auth-title     { font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--color-navy); margin-bottom: var(--sp-2); }
+.auth-subtitle  { font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--sp-6); }
+.auth-divider   { display: flex; align-items: center; gap: var(--sp-4); color: var(--color-text-muted); font-size: var(--text-sm); margin: var(--sp-5) 0; }
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; height: 1px; background: var(--color-border); }
+.auth-footer    { text-align: center; font-size: var(--text-sm); color: var(--color-text-secondary); margin-top: var(--sp-5); }
+.auth-footer a  { color: var(--color-navy); font-weight: var(--font-medium); }
+.auth-footer a:hover { color: var(--color-accent); }
+
+/* Stock indicator */
+.stock-in    { color: var(--color-success); font-size: var(--text-sm); font-weight: var(--font-medium); }
+.stock-low   { color: var(--color-warning); font-size: var(--text-sm); font-weight: var(--font-medium); }
+.stock-out   { color: var(--color-danger); font-size: var(--text-sm); font-weight: var(--font-medium); }
+
+/* Price formatting */
+.price-amount { font-variant-numeric: tabular-nums; }
+
+/* Breadcrumb */
+.breadcrumb { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--sp-6); }
+.breadcrumb a:hover { color: var(--color-navy); }
+.breadcrumb-sep { color: var(--color-border-dark); }
