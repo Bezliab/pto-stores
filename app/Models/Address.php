@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
+// probably the address
 class Address extends Model
 {
     protected $fillable = [
